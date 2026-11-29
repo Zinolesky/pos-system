@@ -4,7 +4,7 @@ if (-not (Test-Path $dotnetExe)) {
     $dotnetExe = "dotnet"
 }
 $env:DOTNET_ROOT = "C:\Program Files\dotnet"
-$env:NUGET_PACKAGES = "D:\Users\.nuget\packages"
+$env:NUGET_PACKAGES = "D:\Users\Zinolesky\.nuget\packages"
 $env:PATH = "C:\Program Files\dotnet;$env:PATH"
 
 $releaseExe = "$PSScriptRoot\src\PosSystem.Frontend\bin\Release\net8.0-windows\PosSystem.Frontend.exe"

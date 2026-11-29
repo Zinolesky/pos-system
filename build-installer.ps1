@@ -4,7 +4,7 @@ if (-not (Test-Path $dotnetExe)) {
     $dotnetExe = "dotnet"
 }
 $env:DOTNET_ROOT = "C:\Program Files\dotnet"
-$env:NUGET_PACKAGES = "D:\Users\.nuget\packages"
+$env:NUGET_PACKAGES = "D:\Users\Zinolesky\.nuget\packages"
 $env:PATH = "C:\Program Files\dotnet;$env:PATH"
 
 Write-Host "1. Publishing self-contained win-x64 release (ReadyToRun native codegen) for PosSystem.Frontend..." -ForegroundColor Cyan

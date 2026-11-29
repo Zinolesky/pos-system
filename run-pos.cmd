@@ -1,6 +1,6 @@
 @echo off
 set "DOTNET_ROOT=C:\Program Files\dotnet"
-set "NUGET_PACKAGES=D:\Users\.nuget\packages"
+set "NUGET_PACKAGES=D:\Users\Zinolesky\.nuget\packages"
 set "PATH=C:\Program Files\dotnet;%PATH%"
 
 set "REL_EXE=%~dp0src\PosSystem.Frontend\bin\Release\net8.0-windows\PosSystem.Frontend.exe"
